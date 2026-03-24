@@ -1,4 +1,6 @@
-# Ana Beatriz
+# 👩‍💻 Ana Beatriz  
+### Front-End & Back-End Developer | UI/UX Enthusiast
+
 ## Conecte-se comigo 
 [![GitHub](https://img.shields.io/badge/GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ana-Btrzz) [![LinkedIn](https://img.shields.io/badge/LinkedIn-C084FC?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ana-beatriz-baa39875) 
 
@@ -10,3 +12,6 @@
 
 ## Minhas Contribuições 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Ana-Btrzz&theme=transparent&background=000000&border=C084FC&dates=E9D5FF&ring=C084FC&fire=C084FC&currStreakLabel=C084FC)](https://git.io/streak-stats)
+
+## ⭐ Projetos em Destaque
+- 🔗 [Meu Portfólio](https://portfolio-six-flame-59.vercel.app)
