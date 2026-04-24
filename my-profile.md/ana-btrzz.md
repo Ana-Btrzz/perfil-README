@@ -1,5 +1,5 @@
 # 👩‍💻 Ana Beatriz  
-### Front-End & Back-End Developer | UI/UX Enthusiast
+### Front-End & Back-End Developer
 
 ## Conecte-se comigo 
 [![GitHub](https://img.shields.io/badge/GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ana-Btrzz) [![LinkedIn](https://img.shields.io/badge/LinkedIn-C084FC?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ana-beatriz-baa39875) 
